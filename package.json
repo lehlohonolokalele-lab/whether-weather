@@ -1,0 +1,28 @@
+{
+  "name": "whether-weather",
+  "version": "1.0.0",
+  "description": "(Whether) Weather - 7-day weather forecasting web app built with Eleventy, Bulma, and JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node ./node_modules/.bin/eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lehlohonolokalele-lab/whether-weather.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lehlohonolokalele-lab/whether-weather/issues"
+  },
+  "homepage": "https://github.com/lehlohonolokalele-lab/whether-weather#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "devDependencies": {
+    "@11ty/eleventy-navigation": "^1.0.5"
+  }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html class="has-background-black" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>(Whether) Weather : {{ title }}</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/versions/bulma-no-dark-mode.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <script src="https://kit.fontawesome.com/4383395c5c.js" crossorigin="anonymous"></script>
+    <script src="/js/bulma.js"></script>
+
+    {% if script %}
+    <script src="{{ script }}"></script>
+    {% endif %}
+</head>
+
+<body>
+    {% include "nav.njk" %}
+    <main class="columns is-multiline box has-background-grey-darker is-vcentered">
+        {% include "header.njk" %}
+        {{ content | safe }}
+    </main>
+    {% include "footer.njk" %}
+</body>
+
+</html>
